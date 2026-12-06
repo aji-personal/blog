@@ -1,7 +1,7 @@
 ---
 layout: narrative
 title: "梦后即焚"
-author: "季容"
+author: ""
 fandom: "龙族"
 ---
 
@@ -277,16 +277,3 @@ fandom: "龙族"
 
 ---
 
-《梦后即焚》
-
-作者：季容
-
-龙族 FANBOOK
-
-楚子航×路明非/路明非×路明非
-
-Coypright
-
-仅供同好交流 未经授权请勿传播 禁止二次出售
-
-禁止翻印
