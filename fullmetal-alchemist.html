@@ -1,0 +1,31 @@
+---
+layout: default
+title: 钢之炼金术师
+permalink: /fullmetal-alchemist/
+---
+
+<div class="toc">
+
+  <p><a href="{{ site.baseurl }}/catalogue/">← 返回文章目录</a></p>
+
+  <h1>钢之炼金术师</h1>
+
+  <p>Fullmetal Alchemist</p>
+
+  <hr>
+
+  {% assign works = site.texts | where: "fandom", "钢之炼金术师" %}
+
+  {% if works.size == 0 %}
+    <p>暂无收录文章。</p>
+  {% else %}
+    <ul class="texts">
+      {% for item in works %}
+        <li class="text-title">
+          <a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+</div>
