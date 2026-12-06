@@ -1,6 +1,6 @@
 ---
 layout: narrative
-title: "第一篇文章"
+title: "1"
 author: "aji"
 category: "同人作品"
 fandom: "龙族"
