@@ -3,13 +3,13 @@ layout: narrative
 title: "第一篇文章"
 author: "aji"
 category: "同人作品"
-fandom: "黑塔利亚"
+fandom: "龙族"
 pairing: "Dover"
 ---
 
-**配对：** 英法
+**配对：** 楚路
 
-**分级：** 全年龄
+
 
 **预警：** 无
 
