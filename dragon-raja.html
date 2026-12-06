@@ -1,0 +1,31 @@
+---
+layout: default
+title: 龙族
+permalink: /dragon-raja/
+---
+
+<div class="toc">
+
+  <p><a href="{{ site.baseurl }}/catalogue/">← 返回文章目录</a></p>
+
+  <h1>龙族</h1>
+
+  <p>Dragon Raja</p>
+
+  <hr>
+
+  {% assign works = site.texts | where: "fandom", "龙族" %}
+
+  {% if works.size == 0 %}
+    <p>暂无收录文章。</p>
+  {% else %}
+    <ul class="texts">
+      {% for item in works %}
+        <li class="text-title">
+          <a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+</div>
