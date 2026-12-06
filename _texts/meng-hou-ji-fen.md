@@ -1,7 +1,6 @@
 ---
 layout: narrative
 title: "梦后即焚"
-author: ""
 fandom: "龙族"
 ---
 
