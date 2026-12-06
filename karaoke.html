@@ -1,0 +1,31 @@
+---
+layout: default
+title: 去唱卡拉OK吧！
+permalink: /karaoke/
+---
+
+<div class="toc">
+
+  <p><a href="{{ site.baseurl }}/catalogue/">← 返回文章目录</a></p>
+
+  <h1>去唱卡拉OK吧！</h1>
+
+  <p>Let's Go Karaoke!</p>
+
+  <hr>
+
+  {% assign works = site.texts | where: "fandom", "去唱卡拉OK吧！" %}
+
+  {% if works.size == 0 %}
+    <p>暂无收录文章。</p>
+  {% else %}
+    <ul class="texts">
+      {% for item in works %}
+        <li class="text-title">
+          <a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+</div>
