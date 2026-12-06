@@ -1,6 +1,6 @@
 ---
 layout: narrative
-title: "1"
+title: "远信"
 author: "aji"
 category: "同人作品"
 fandom: "龙族"
