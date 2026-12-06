@@ -8,25 +8,7 @@ title: 首页
 
   <p>欢迎。</p>
 
-  
-
   <p>这里存放着一些碎片。</p>
 
   <p>请在阅读前留意各篇文章的相关说明。</p>
-</div>
-
-<hr>
-
-<div class="toc" id="catalogue">
-  <h2>文章目录</h2>
-
-  <ul class="texts">
-    {% for item in site.texts %}
-    <li class="text-title">
-      <a href="{{ site.baseurl }}{{ item.url }}">
-        {{ item.title }}
-      </a>
-    </li>
-    {% endfor %}
-  </ul>
 </div>
