@@ -1,12 +1,10 @@
 ---
 layout: narrative
-title: "环形监狱 Ⅰ"
+title: "环形监狱 "
 fandom: "龙族"
 ---
 
 配对：路中心
-
-Origin：《龙族》FANBOOK
 
 ---
 
